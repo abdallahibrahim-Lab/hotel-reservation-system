@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Categories - Best Hotels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Select Your Hotel Type</h1></header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="details.html">Room Details</a>
+    </nav>
+    <div class="container">
+        <div class="card" onclick="selectCategory('Luxury')">
+            <img src="luxury.jpg" alt="Luxury Hotels">
+            <h3>Luxury Hotels</h3>
+        </div>
+        <div class="card" onclick="selectCategory('Business')">
+            <img src="business.jpg" alt="Business Hotels">
+            <h3>Business Hotels</h3>
+        </div>
+        <div class="card" onclick="selectCategory('Family')">
+            <img src="family.jpg" alt="Family Hotels">
+            <h3>Family Hotels</h3>
+        </div>
+        <div class="card" onclick="selectCategory('Budget')">
+            <img src="budget.jpg" alt="Budget Hotels">
+            <h3>Budget Hotels</h3>
+        </div>
+        <div class="card" onclick="selectCategory('Beach')">
+            <img src="beach.jpg" alt="Beach Resorts">
+            <h3>Beach Resorts</h3>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
